@@ -1,0 +1,8 @@
+wp-content/
+└── plugins/
+    └── simple-faq-accordion/
+        ├── simple-faq-accordion.php   ← main plugin file
+        ├── sfa-admin-page.php
+        ├── sfa-style.css              ← CSS for FAQ styling
+        ├── sfa-script.js              ← JS for accordion behavior
+        └── sfa-admin.js               ← JS for admin page behavior

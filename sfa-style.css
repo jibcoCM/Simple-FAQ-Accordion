@@ -1,0 +1,16 @@
+/* Wrapper */
+.sfa-wrapper { margin: 1rem 0; }
+.sfa-heading { margin-bottom: 0.75rem; }
+
+/* Items */
+.sfa-list .faq-item { border-bottom: 1px solid #e5e7eb; padding: 0.5rem 0; }
+
+.faq-question { 
+  cursor: pointer; display: flex; justify-content: space-between; align-items: center; 
+  margin: 0; padding: 0.5rem 0; line-height: 1.35;
+}
+.faq-question:focus { outline: 2px solid #3b82f6; outline-offset: 2px; }
+.faq-question .icon { font-weight: 700; margin-left: 0.75rem; }
+
+.faq-answer { padding: 0 0 0.75rem 0; }
+
